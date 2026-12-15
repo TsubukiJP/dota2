@@ -25485,7 +25485,6 @@
     "DOTA_SeasonPass_Rewards_Expire": "{g:dota_event_name:event_id} イベント終了日：",
     "DOTA_SeasonPass_Rewards_ExpireLabel": "イベント終了：",
     "DOTA_SeasonPass_Rewards_Expired": "{g:dota_event_name:event_id} 有効期限：",
-    "DOTA_SeasonPass_Rewards_Ended": "{g:dota_event_name:event_id} は終了しました。",
     "DOTA_TI7_BattlePass_EndDate_Purchase": "バトルパスレベルの購入期限は2017年8月12日です",
     "DOTA_TI7_BattlePass_Level225Reward_Soon": "クンカ用プレステージアイテムと<br>新たなクエストパス",
     "DOTA_TI7_BattlePass_Level225Reward": "クンカ用プレステージアイテム",
@@ -26130,6 +26129,7 @@
     "DOTA_Play_AbilityDraft_Text": "ドラフト画面をリワークし、15体のヒーローを追加。",
     "DOTA_GameMode_AbilityDraft_ChangeLog_Title": "変更履歴",
     "DOTA_GameMode_AbilityDraft_ChangeLog_Tooltip": "アビリティドラフトの最新アップデートを見る",
+    "DOTA_GameMode_AbilityDraft_ChangeLog_Latest_Dec_09_2026": "\r\n\t<b><font color='#ffffff'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2026年12月9日</font></b>\r\n\t<br>• ベックスとそのアビリティはドラフト可能\r\n\t<br>• オーガ・マギのマルチキャストはドラフト可能\r\n\t<br>• アンダイイングのゾンビバイトは、フレッシュゴーレムのドラフト時にアグニムシャードで付与される\r\n\t<br>• テッキーズの地雷原の標識は、プロキシミティマインのドラフト時にアグニムのセプターで付与される\r\n\t<br>• クリンクスのバーニングアーミーは、スケルトンウォークのドラフト時にアグニムのセプターで付与される\r\n\t<br>• ブルードマザーの巣の移動速度ボーナスは、どの巣でも有効\r\n\t<br>• チェンの固有アビリティ「狂信者」が機能しない問題を修正\r\n\t<br>• ジャキロがリキッドファイアを付与できない問題を修正\r\n\t<br>• ルナのムーングレイブで、特定のアビリティと組み合わせた場合に無限に攻撃が行われる問題を修正\r\n\t<br>• アンチメイジのカウンタースペルで、アグニムシャードによるアップグレードが機能しない問題を修正\r\n\t<br>• ハスカーがノスルプロジェクション中にアビリティをキャストできない問題を修正\r\n\t<br>• ヴィサージュの墓場の静けさで、飛行中の視界が付与される問題を修正\r\n\t<br>• ラルゴのアンコールで、グリムストロークの闇の肖像による分身のバフがコピーされる問題を修正\r\n\t<br>• レギオンコマンダーの打ち負かせ！で、アーマーが永続効果にならない問題を修正\r\n\t<br>• モンキーキングの兵士で、レギオンコマンダーの打ち負かせ！によるアーマーのスタックが付与される問題を修正\r\n\t<br>• テッキーズのリアクティブテーザーが、ラルゴのアグニムシャードがある状態でキャストするとアビリティバーから消える問題を修正",
     "DOTA_GameMode_AbilityDraft_ChangeLog_Latest_Jul_30_2026": "\r\n\t<b><font color='#ffffff'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2026年7月30日</font></b>\r\n\t<br>• 攻撃力変動アビリティがトリガー攻撃で動作しない問題を修正\r\n\t<br>• ラプター召喚を切り替えると、アビリティが永久に消える問題を修正\r\n\t<br>• リアリティを他のプレイヤーのシャドウステップの分身に使用できる問題を修正\r\n\t<br>• ゲーム開始時に発生するアビリティシートの表示上の問題を修正\r\n\t<br>• スピリットフォームがリコールを与える問題を修正\r\n\t<br>• アグニムのセプターを持っていると、マナヴォイドでブリンクフラグメントが付与される問題を修正\r\n\t<br>• プレイグワードをドラフトするとポイズンスティングが付与される問題を修正\r\n\t<br>• ゴーストシップをドラフトするとアドミラルのラムが付与される問題を修正\r\n\t<br>• レイヴンベールをドラフトするとショウドウのサイが付与される問題を修正\r\n\t<br>• ネザーストライクのセプターがプレイナーポケットを付与する問題を修正\r\n\t<br>• オーバーグロウスのセプターが強化可能なアイズ・イン・フォレストを付与する問題を修正\r\n\t<br>• 墓守のクロークのアグニムシャードアップグレードが機能しない問題を修正\r\n\t<br>• ノスルプロジェクションで不安定な調合物質・投げつけが無限に発動する問題を修正。ノスルプロジェクションを使用すると調合が終了するようになった\r\n\t<br>• プーフでチームに所属していないミーポのモデルにグローバルにテレポートできる問題を修正\r\n\t<br>• サイレンサーで、対象が表示されないデバフの影響を受けていると、インテリジェンスを奪う問題を修正\r\n\t<br>• サイレンサーの一時的なコピー体（悟空の兵士など）がインテリジェンスを奪う問題を修正\r\n\t<br>• フラックキャノンの攻撃がクリーブになる問題を修正\r\n\t<br>• ピアース・ザ・ベールでムエルタの攻撃が発動する問題を修正\r\n\t<br>• オラクルのフォルスプロミスをドラフトすると、オラクルのアビリティ「占術師の山札」もドラフトされ、アグニムのセプターでアンロックされる\r\n\t<br>• レイスキングのボーンガードがドラフト可能になった\r\n\t<br>• ナイトストーカーのミッドナイトフィーストがドラフト可能になった\r\n\t<br>•アウトワールド・デストロイヤーのオブジャーゲーションがドラフト可能になった\r\n\t<br>• トロール・ウォーロードのバーサーカーレイジがドラフト可能になった\r\n\t<br>• ホイール・オブ・ワンダーをドラフトすると、アグニムのシャードによってスポットライトが付与される\r\n\t<br>• イグナイトをドラフトすると、アグニムのシャードによってファイアシールドが付与される\r\n\t<br>• キネティックフィールドをドラフトすると、アグニムのシャードによってキネティックフェンスが付与される\r\n\t<br>• タッグチームをドラフトすると、アグニムのシャードによって飲み仲間が付与される\r\n\t<br>• ピアース・ザ・ベールをドラフトすると、アグニムのシャードによってスペクトラルスラッグが付与される\r\n\t<br>• トロール・ウォーロードのワーリングアックス（近接）とワーリングアックス（遠距離）は、1ゲーム中にどちらか一方のみドラフト可能\r\n\t<br>• リングマスターがスーベニアを持っていない問題を修正\r\n\t<br>• イオのスピリットをアビリティ内/外で切り替えていない場合、アビリティボタンがなくなる問題を修正\r\n\t<br>• ツリーグラブによってトロールのモデルが攻撃できなくなる問題を修正\r\n\t<br>• ツリーダンスで木々の間をジャンプできない問題を修正。オートキャストを切り替えて、樹上でプライマルスプリングに切り替えられるようになった\r\n\t<br>• インヴォーカーのセプターとシャードで、可能なすべてのアビリティをアップグレードできるようになった",
     "DOTA_GameMode_AbilityDraft_ChangeLog_Latest_Dec_15_2025": "\r\n\t<b><font color='#ffffff'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2025年12月15日</font></b>\r\n\t<br>• セイウチパンチの相乗効果（スワッシュバックル、スターブレイカーなど）を修正\r\n\t<br>• タイムロックがスワッシュバックル、リルシュレッダー、ファルコントスでPROCしない問題を修正\r\n\t<br>• フェイタルボンド + シニスターゲイズ（イービルアイのファセット）が無限にダメージを与える問題を修正\r\n\t<br>• シャドウフィーンド：ネクロマスタリーをフィースト・オブ・ソウルズに置き換え\r\n\t<br>• ファントム・アサシン：ブラーをイマテリアルに置き換え\r\n\t<br>• ファントム・アサシン：クー・ド・グレイスでブラーが付与されるようになりました\r\n\t<br>• スペクター：デゾレイトをシャドウステップに置き換え\r\n\t<br>• スペクター：ホーントでリアリティが付与されるようになりました\r\n\t<br>• ローンドルイド：新アビリティ「エンタングル」\r\n\t<br>• スラーク：エッセンスシフトを海水のシヴに置き換え\r\n\t<br>• メデューサ：新アビリティ「ゴルゴンの手」",
     "DOTA_GameMode_AbilityDraft_ChangeLog_Latest_June_18_2025": "\r\n\t<b><font color='#ffffff'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2015年6月18日</font></b>\r\n\t<br>• ドラフト中のヒーローツールチップにタレントツリーを追加。ヒーローボタンにカーソルを合わせるとタレントツリーが表示される。\r\n\t<br>• 自分のピックが近づいたとき、カウントダウン音が鳴らない問題を修正。\r\n\t<br>• 間違ったタレントが表示されたりタレントが表示されなかったりするシステムバグを修正。\r\n\t<br>• ショウドウのサイとカズライのカタナが機能しない問題を修正。\r\n\t<br>• エクソシズムからウィッチクラフトが付与される問題を修正。\r\n\t<br>• ウォーロードのランペイジが誤ってシャードで付与されてしまう問題を修正。\r\n\t<br>• ファセットピッカーのドロップダウンで、時折選択されたファセットがドラフト中に表示されなくなる問題を修正。",
@@ -40609,6 +40609,7 @@
     "dota_settings_bind_FilterHero": "ヒーローユニットとのみインタラクト",
     "dota_settings_bind_FilterNonHero": "ヒーロー以外のユニットとのみインタラクト",
     "dota_settings_bind_OverlayMapToggle": "オーバーレイマップを表示",
+    "dota_settings_bind_OverlayMapInputKey": "オーバーレイマップの入力キー",
     "dota_settings_test_mic": "マイクのテスト",
     "dota_settings_stop_test_mic": "マイクのテストを停止",
     "dota_settings_open_ping_wheel": "+ 左クリック長押し",
@@ -42294,6 +42295,7 @@
     "DOTA_DarkCarnival_Chapter2": "第2章",
     "DOTA_DarkCarnival_Chapter3": "第3章",
     "DOTA_DarkCarnival_StoryComplete": "第1幕完了",
+    "DOTA_DarkCarnival_StoryComplete_General": "ストーリークリア！",
     "DOTA_DarkCarnival_StoryCompleteDescription": "結末は…",
     "DOTA_DarkCarnival_StoryCompleteGetPack": "秘密の部屋パックでストーリーをもっとアンロック！",
     "DOTA_DarkCarnival_EntireStoryComplete": "全ストーリーを完了！",
@@ -42682,6 +42684,7 @@
     "dota_chatwheel_translation_darkcarnival_look_who_showed_up": "うわ。誰が来たかと思えば…",
     "dota_chatwheel_translation_darkcarnival_by_the_gods": "なんてこった。",
     "dota_chatwheel_translation_darkcarnival_im_in_your_head": "ここにいる！ いや、いるのか？ 頭の中にいる！",
+    "dota_chatwheel_translation_darkcarnival_whew_that_was_hard": "ふう！ 大変だった！ …と言いたいところだけど、楽勝だった！",
     "dota_chatwheel_source_fishwitch": "グリンドルプリット",
     "dota_chatwheel_source_hoodwink": "Hoodwink",
     "dota_chatwheel_source_clown": "クラレンス",
@@ -44081,5 +44084,6 @@
     "DOTA_ServersFull_Button_QueueAnyway": "構わずキューに入る",
     "DOTA_ServersFull_Button_SelectRegions": "リージョンを選択",
     "DOTA_ServersFull_TooltipInfo": "現在、このリージョンのサーバーはすべて使用中です。マッチの成立までに非常に長い時間がかかる可能性があります。",
-    "DOTA_ServersFull_MatchFormationTimeout": "現在利用可能なサーバーがありません。数分後にもう一度お試しいただくか、別のリージョンを選択してください。"
+    "DOTA_ServersFull_MatchFormationTimeout": "現在利用可能なサーバーがありません。数分後にもう一度お試しいただくか、別のリージョンを選択してください。",
+    "DOTA_Dashboard_PreviewAnimationControls": "アニメーション {d:anim_index}/{d:anim_count} : {s:anim_name}"
 }
